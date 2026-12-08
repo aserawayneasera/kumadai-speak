@@ -9,7 +9,7 @@ export default function HomePage() {
     <>
       <AppShell />
       <SupportFreeApp />
-      {/* <AdSenseAd slot="4662267919" label="Advertisement" /> */}
+      <AdSenseAd slot="4662267919" label="Advertisement" />
       <AppFooter appName='Kumamoto Tap & Speak' />
      
     </>
