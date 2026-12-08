@@ -1,5 +1,6 @@
 'use client';
 import Image from 'next/image';
+import { AdSenseScript } from './AdSenseAd';
 import { AppearanceControl } from './Appearance';
 
 export default function Header({ title, subtitle, right, language = 'en' }: { title: string; subtitle: string; right?: React.ReactNode; language?: string }) {
@@ -21,11 +22,7 @@ export default function Header({ title, subtitle, right, language = 'en' }: { ti
         </div>
         {right}
       </div>
-      <script
-        async
-        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6011878067417552"
-        crossOrigin="anonymous"
-      />
+      <AdSenseScript />
     </header>
   );
 }
